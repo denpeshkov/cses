@@ -50,6 +50,7 @@ members = [
   "number-spiral",
   "palindrome-reorder",
   "permutations",
+  "planets-and-kingdoms",
   "playlist",
   "projects",
   "reading-books",
