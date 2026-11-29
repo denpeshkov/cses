@@ -45,6 +45,7 @@ members = [
   "movie-festival",
   "movie-festival-2",
   "nearest-smaller-value",
+  "necessary-roads",
   "nested-ranges-check",
   "nested-ranges-count",
   "number-spiral",
