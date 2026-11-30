@@ -34,6 +34,7 @@ members = [
   "increasing-subsequence",
   "labyrinth",
   "longest-common-subsequence",
+  "mail-delivery",
   "maximum-subarray-sum",
   "maximum-subarray-sum-2",
   "message-route",
