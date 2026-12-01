@@ -30,6 +30,7 @@ members = [
   "flight-routes-check",
   "gray-code",
   "grid-paths-1",
+  "hamiltonian-flights",
   "increasing-array",
   "increasing-subsequence",
   "labyrinth",
