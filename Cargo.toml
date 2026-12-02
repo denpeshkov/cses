@@ -63,6 +63,7 @@ members = [
   "removing-digits",
   "repetitions",
   "restaurant-customers",
+  "road-reparation",
   "room-allocation",
   "round-trip",
   "stick-lengths",
