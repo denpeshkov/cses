@@ -66,6 +66,7 @@ members = [
   "road-reparation",
   "room-allocation",
   "round-trip",
+  "shortest-routes-1",
   "stick-lengths",
   "subarray-sums-1",
   "subarray-sums-2",
