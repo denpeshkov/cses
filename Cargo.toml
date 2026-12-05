@@ -67,6 +67,7 @@ members = [
   "room-allocation",
   "round-trip",
   "shortest-routes-1",
+  "shortest-routes-2",
   "stick-lengths",
   "subarray-sums-1",
   "subarray-sums-2",
