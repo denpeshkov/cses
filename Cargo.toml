@@ -26,6 +26,7 @@ members = [
   "edit-distance",
   "elevator-rides",
   "factoty-machines",
+  "flight-discount",
   "ferris-wheel",
   "flight-routes-check",
   "gray-code",
