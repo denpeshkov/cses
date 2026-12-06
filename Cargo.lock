@@ -123,6 +123,10 @@ name = "hamiltonian-flights"
 version = "0.1.0"
 
 [[package]]
+name = "high-score"
+version = "0.1.0"
+
+[[package]]
 name = "increasing-array"
 version = "0.1.0"
 
