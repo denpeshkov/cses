@@ -115,6 +115,10 @@ name = "flight-discount"
 version = "0.1.0"
 
 [[package]]
+name = "flight-routes"
+version = "0.1.0"
+
+[[package]]
 name = "flight-routes-check"
 version = "0.1.0"
 

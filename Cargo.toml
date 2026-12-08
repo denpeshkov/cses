@@ -29,6 +29,7 @@ members = [
   "factoty-machines",
   "ferris-wheel",
   "flight-discount",
+  "flight-routes",
   "flight-routes-check",
   "gray-code",
   "grid-paths-1",
