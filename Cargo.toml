@@ -70,6 +70,7 @@ members = [
   "road-reparation",
   "room-allocation",
   "round-trip",
+  "round-trip-2",
   "shortest-routes-1",
   "shortest-routes-2",
   "stick-lengths",
