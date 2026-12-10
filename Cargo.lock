@@ -123,6 +123,10 @@ name = "flight-routes-check"
 version = "0.1.0"
 
 [[package]]
+name = "game-routes"
+version = "0.1.0"
+
+[[package]]
 name = "gray-code"
 version = "0.1.0"
 
