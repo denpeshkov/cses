@@ -76,6 +76,7 @@ members = [
   "stick-lengths",
   "subarray-sums-1",
   "subarray-sums-2",
+  "sum-of-four-values",
   "sum-of-three-values",
   "sum-of-two-values",
   "tasks-and-deadlines",

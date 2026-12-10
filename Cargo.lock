@@ -303,6 +303,10 @@ name = "subarray-sums-2"
 version = "0.1.0"
 
 [[package]]
+name = "sum-of-four-values"
+version = "0.1.0"
+
+[[package]]
 name = "sum-of-three-values"
 version = "0.1.0"
 
