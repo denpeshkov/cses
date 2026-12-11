@@ -151,6 +151,10 @@ name = "increasing-subsequence"
 version = "0.1.0"
 
 [[package]]
+name = "investigation"
+version = "0.1.0"
+
+[[package]]
 name = "labyrinth"
 version = "0.1.0"
 

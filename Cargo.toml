@@ -38,6 +38,7 @@ members = [
   "high-score",
   "increasing-array",
   "increasing-subsequence",
+  "investigation",
   "labyrinth",
   "longest-common-subsequence",
   "longest-flight-route",
