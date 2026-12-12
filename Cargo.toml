@@ -61,6 +61,7 @@ members = [
   "number-spiral",
   "palindrome-reorder",
   "permutations",
+  "planets-queries-1",
   "planets-and-kingdoms",
   "playlist",
   "projects",

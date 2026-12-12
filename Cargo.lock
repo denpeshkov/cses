@@ -247,6 +247,10 @@ name = "planets-and-kingdoms"
 version = "0.1.0"
 
 [[package]]
+name = "planets-queries-1"
+version = "0.1.0"
+
+[[package]]
 name = "playlist"
 version = "0.1.0"
 
