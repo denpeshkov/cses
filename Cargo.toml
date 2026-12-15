@@ -71,7 +71,7 @@ members = [
   "removal-game",
   "removing-digits",
   "repetitions",
-  "restaurant-customers",
+  "restaurant-customers", "road-construction",
   "road-reparation",
   "room-allocation",
   "round-trip",
