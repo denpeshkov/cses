@@ -10,6 +10,7 @@ members = [
   "building-roads",
   "building-teams",
   "chessboard-and-queens",
+  "coin-collector",
   "coin-combinations-1",
   "coin-combinations-2",
   "collecting-numbers",

@@ -39,6 +39,10 @@ name = "chessboard-and-queens"
 version = "0.1.0"
 
 [[package]]
+name = "coin-collector"
+version = "0.1.0"
+
+[[package]]
 name = "coin-combinations-1"
 version = "0.1.0"
 
