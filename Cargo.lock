@@ -327,6 +327,10 @@ name = "shortest-routes-2"
 version = "0.1.0"
 
 [[package]]
+name = "static-range-minimum-queries"
+version = "0.1.0"
+
+[[package]]
 name = "static-range-sum-queries"
 version = "0.1.0"
 
