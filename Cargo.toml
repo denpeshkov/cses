@@ -82,6 +82,7 @@ members = [
   "round-trip-2",
   "shortest-routes-1",
   "shortest-routes-2",
+  "static-range-sum-queries",
   "stick-lengths",
   "subarray-sums-1",
   "subarray-sums-2",
