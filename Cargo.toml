@@ -26,6 +26,7 @@ members = [
   "distinct-values-subarrays",
   "distinct-values-subarrays-2",
   "distinct-values-subsequences",
+  "dynamic-range-minimum-queries",
   "dynamic-range-sum-queries",
   "edit-distance",
   "elevator-rides",
