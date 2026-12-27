@@ -20,15 +20,15 @@ fn main() {
     }
 
     let mut st = SegmentTree::new(n);
-    st.build(&data, 0, 0..n);
+    st.build(&data, 1, 0..n);
     for _ in 0..q {
         let op = parse();
         if op == 1 {
             let (idx, val) = (parse() - 1, parse());
-            st.update(0, 0..n, idx, val);
+            st.update(1, 0..n, idx, val);
         } else if op == 2 {
             let (l, r) = (parse() - 1, parse() - 1);
-            println!("{}", st.query(0, 0..n, l..r + 1));
+            println!("{}", st.query(1, 0..n, l..r + 1));
         }
     }
 }
@@ -50,9 +50,9 @@ impl SegmentTree {
             return;
         }
         let m = (seg.start + seg.end) / 2;
-        self.build(data, 2 * node + 1, seg.start..m);
-        self.build(data, 2 * node + 2, m..seg.end);
-        self.tree[node] = min(self.tree[2 * node + 1], self.tree[2 * node + 2]);
+        self.build(data, 2 * node, seg.start..m);
+        self.build(data, 2 * node + 1, m..seg.end);
+        self.tree[node] = min(self.tree[2 * node], self.tree[2 * node + 1]);
     }
 
     fn update(&mut self, node: usize, seg: Range<usize>, idx: usize, val: usize) {
@@ -62,11 +62,11 @@ impl SegmentTree {
         }
         let m = (seg.start + seg.end) / 2;
         if idx < m {
-            self.update(2 * node + 1, seg.start..m, idx, val)
+            self.update(2 * node, seg.start..m, idx, val)
         } else {
-            self.update(2 * node + 2, m..seg.end, idx, val)
+            self.update(2 * node + 1, m..seg.end, idx, val)
         }
-        self.tree[node] = min(self.tree[2 * node + 1], self.tree[2 * node + 2]);
+        self.tree[node] = min(self.tree[2 * node], self.tree[2 * node + 1]);
     }
 
     fn query(&mut self, node: usize, seg: Range<usize>, range: Range<usize>) -> usize {
@@ -78,8 +78,8 @@ impl SegmentTree {
         }
         let m = (seg.start + seg.end) / 2;
         min(
-            self.query(2 * node + 1, seg.start..m, range.clone()),
-            self.query(2 * node + 2, m..seg.end, range.clone()),
+            self.query(2 * node, seg.start..m, range.clone()),
+            self.query(2 * node + 1, m..seg.end, range.clone()),
         )
     }
 }
