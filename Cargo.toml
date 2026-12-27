@@ -71,6 +71,7 @@ members = [
     "planets-queries-1",
     "playlist",
     "projects",
+    "range-update-queries",
     "range-xor-queries",
     "reading-books",
     "rectangle-cutting",

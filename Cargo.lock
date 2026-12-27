@@ -283,6 +283,10 @@ name = "projects"
 version = "0.1.0"
 
 [[package]]
+name = "range-update-queries"
+version = "0.1.0"
+
+[[package]]
 name = "range-xor-queries"
 version = "0.1.0"
 
