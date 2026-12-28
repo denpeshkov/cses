@@ -34,7 +34,7 @@ members = [
     "ferris-wheel",
     "flight-discount",
     "flight-routes",
-    "flight-routes-check",
+    "flight-routes-check", "forest-queries",
     "game-routes",
     "giant-pizza",
     "gray-code",
