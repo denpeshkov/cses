@@ -47,6 +47,7 @@ members = [
     "increasing-subsequence",
     "investigation",
     "labyrinth",
+    "list-removals",
     "longest-common-subsequence",
     "longest-flight-route",
     "mail-delivery",
